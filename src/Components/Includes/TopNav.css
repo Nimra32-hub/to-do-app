@@ -1,0 +1,44 @@
+.logoName {
+  font-family: "Dancing Script", cursive;
+  color: #f0711c;
+}
+
+.items {
+  color: black;
+  transition: color 0.2s ease;
+}
+
+.items:hover {
+  color: #cd5050;
+}
+
+.form-check.form-switch {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-top: 2px;
+}
+
+.form-check-input {
+  /* width: 3rem; */
+  height: 1.5rem;
+  cursor: pointer;
+  background-color: #e9ecef;
+  border: none;
+  box-shadow: none;
+  transition: all 0.3s ease;
+}
+
+.form-check-input:checked {
+  background-color: orange;
+}
+
+.form-check-input:focus {
+  box-shadow: 0 0 0 0.2rem rgba(255, 165, 0, 0.3);
+}
+
+@media (max-width: 767px) {
+  .navbar-collapse {
+    text-align: center;
+  }
+}
